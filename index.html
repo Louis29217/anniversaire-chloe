@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joyeux Anniversaire Chloé !</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #00b4db, #0083b0); /* Bleu lagon */
+            color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            text-align: center;
+            overflow-x: hidden;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            max-width: 90%;
+            animation: fadeIn 1.5s ease-out;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            color: #ffcc33; /* Or */
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .age {
+            font-size: 5rem;
+            font-weight: bold;
+            margin: 10px 0;
+            background: linear-gradient(to bottom, #ffcc33, #ffae00);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        p {
+            font-size: 1.2rem;
+            line-height: 1.6;
+        }
+
+        .destination {
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-top: 20px;
+            padding: 15px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 10px;
+            display: inline-block;
+        }
+
+        .island-icon {
+            font-size: 4rem;
+            margin-bottom: 20px;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Effet de confettis simples */
+        .confetti {
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            background-color: #f2d74e;
+            animation: fall 3s infinite linear;
+        }
+
+        @keyframes fall {
+            to { transform: translateY(100vh) rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="island-icon">🏝️✈️</div>
+        <h1>JOYEUX ANNIVERSAIRE CHLOÉ !</h1>
+        <div class="age">30 ANS</div>
+        <p>Aujourd'hui, une nouvelle décennie commence...</p>
+        <p>Et elle commence sous le soleil des tropiques !</p>
+        
+        <div class="destination">
+            📍 DESTINATION : LES PHILIPPINES
+        </div>
+        
+        <p style="margin-top: 30px; font-style: italic; font-size: 1rem;">
+            Prépare tes valises, ton voyage de rêve t'attend ! 🥥🍹
+        </p>
+    </div>
+
+    <script>
+        for (let i = 0; i < 30; i++) {
+            let confetti = document.createElement('div');
+            confetti.className = 'confetti';
+            confetti.style.left = Math.random() * 100 + 'vw';
+            confetti.style.animationDelay = Math.random() * 3 + 's';
+            confetti.style.backgroundColor = ['#ffcc33', '#fff', '#00e5ff'][Math.floor(Math.random()*3)];
+            document.body.appendChild(confetti);
+        }
+    </script>
+</body>
+</html>
